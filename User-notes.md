@@ -2,7 +2,7 @@ Hello author,
 I have tried to run this project on Ubuntu 14 and went through some efforts with my teammates to get the simulation system working.
 I hope you can help update the tutorials to save others' time and make this project benefit more researchers.
 
-If you you like, you can also add me to your team to let me implement those changes, if you do not have time to do them.
+If you like, you can also add me to your team to let me implement those changes, if you do not have time to do them.
 
 # Here is my summary of the changes:
 1. One of the project used is updated to a faulty version. So we need to revert that project by the following commands:
